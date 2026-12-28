@@ -5,6 +5,7 @@
 - Added supported Python versions: 3.12, 3.13, 3.14
 - Makefile cleanup: release_info.json lines removed
 - Added setuptools<82.0.0 to requirements
+- Updated tags
 
 ## [Version 1.0.3](https://github.com/dataiku/dss-plugin-nlp-google-cloud-translation/releases/tag/v1.0.3) - Support release - 2023-04
 

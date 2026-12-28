@@ -11,9 +11,8 @@
     "supportLevel": "NOT_SUPPORTED",
     "url": "https://www.dataiku.com/product/plugins/nlp-google-cloud-translation/",
     "tags": [
-      "Google",
-      "Cloud",
-      "NLP"
+      "NLP",
+      "Google"
     ]
   }
 }
